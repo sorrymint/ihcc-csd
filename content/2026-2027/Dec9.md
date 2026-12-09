@@ -5,8 +5,6 @@ date: 2026-12-09
 summary: Club Leadership Election, Game Night, and Warrior Christmas
 ---
 
-# Meeting Notes
-
 ## Outline
 
 ### Club Leadership Election
@@ -42,6 +40,7 @@ We need to go shopping SOON for this child.
 
 We need to hold a vote to decide to spend club funds on this child.
 Also I would like to spend an additional up to $50 for things like wrapping paper, tape, and other miscellaneous items.
+This vote must be recorded well to ensure funding is available for this child.
 
 ### Decorating
 
